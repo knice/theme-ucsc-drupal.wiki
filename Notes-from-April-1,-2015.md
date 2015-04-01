@@ -7,3 +7,9 @@
   - Icons from the bottom of the page
   - Icons for sharing news articles
 
+## Development environment
+
+- CSS files need to be in the releases (gulp-zip).
+- Releases need to be available on the web.
+- Vagrant-based development environment seems like the best route.
+
