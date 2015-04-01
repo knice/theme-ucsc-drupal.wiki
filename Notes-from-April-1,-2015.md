@@ -10,6 +10,6 @@
 ## Development environment
 
 - CSS files need to be in the releases (gulp-zip).
-- Releases need to be available on the web.
+- Releases need to be available on the web and Drupal must be able to see them.
 - Vagrant-based development environment seems like the best route.
 
