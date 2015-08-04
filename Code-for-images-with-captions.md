@@ -1,5 +1,5 @@
 1. Images with captions need to be wrapped in a div with a class of `.image-container`
-2. Image captions need to be wrapped in a tag (`<p>` `<div>` `<span>`) with a class of `.image-caption`
+2. Image captions need to be wrapped in a tag (`<span>`, `<p>`, `<div>`) with a class of `.image-caption`
 
 ## Example
 
